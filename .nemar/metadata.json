@@ -1,0 +1,80 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Mutlu, Murat Can": {
+      "orcid": "0000-0003-2933-6985"
+    },
+    "Canbeyli, Reşit": {
+      "orcid": "0000-0003-0669-0412"
+    },
+    "Saybaşılı, Hale": {
+      "orcid": "0000-0002-6016-4651"
+    }
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.6084/m9.figshare.21923175.v1",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1111/ejn.15930",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm000644",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm000644",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "fNIRS Recording of Prefrontal Cortex during Turkish Relative Clause Processing",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "nirs"
+  ],
+  "resource_type_specific": "fNIRS Dataset",
+  "sizes": [
+    "22.62 MB (14 files)"
+  ],
+  "formats": [
+    ".json",
+    ".snirf",
+    ".tsv"
+  ],
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings of prefrontal cortex hemodynamic activity from healthy participants performing a Turkish relative clause processing task. Data were acquired with a 22-channel continuous-wave system at 7.8125 Hz (760 and 850 nm) while participants read 24 sentence-and-question pairs contrasting subject and object relative clauses. This copy is a BIDS-NIRS (SNIRF) conversion of 13 recordings from the public figshare release.",
+  "methods_description": "22-channel continuous-wave fNIRS recorded over the prefrontal cortex at 7.8125 Hz with wavelengths of 760 and 850 nm. Participants performed a relative clause processing task with 24 sentence-and-question pairs. Raw intensity data were stored in SNIRF format and converted to BIDS-NIRS without filtering or resampling.",
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+    },
+    {
+      "term": "Prefrontal Cortex",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D017397"
+    },
+    {
+      "term": "relative clause processing"
+    },
+    {
+      "term": "Turkish"
+    },
+    {
+      "term": "sentence comprehension"
+    }
+  ],
+  "source_hash": "2ee54bc57e9f4cbbd368cf5c68b3031af8657074db8c8bc17bff7f54e83c67fe"
+}
