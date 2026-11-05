@@ -1,0 +1,18 @@
+{
+ "id": "figshare_21923175",
+ "cid": "figshare:21923175",
+ "decision": "convert",
+ "reason": "",
+ "family": "snirf",
+ "fam_order": "1",
+ "hours": "1.53",
+ "participants": "13",
+ "format": "snirf",
+ "device": "unknown",
+ "licence": "CC-BY-4.0",
+ "size_gb": "0.01",
+ "n_files": "7",
+ "bids_compliant": "no",
+ "local_path": "/voyager/ceph/groups/sdp190/bpinto/fnirs500-20261103/data/figshare/21923175",
+ "title": "fNIRS Recording of Prefrontal Cortex during Turkish Relative Clause Processing"
+}
