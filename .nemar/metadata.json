@@ -1,6 +1,11 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "Prefrontal fNIRS during Turkish relative clause processing (Mutlu et al. 2023)",
+  "description": "Prefrontal functional near-infrared spectroscopy (fNIRS) recordings from healthy participants performing a Turkish relative clause processing task. A 22-channel continuous-wave system sampled at 7.8125 Hz at 760 and 850 nm while participants read sentence-and-question pairs, with subject and object relative clauses as conditions. This BIDS-NIRS (SNIRF) copy contains 13 subjects and was converted from the public figshare release.",
+  "methods_description": "Hemodynamic activity was recorded with a 22-channel continuous-wave fNIRS system at 7.8125 Hz (wavelengths 760 and 850 nm) while participants performed a relative clause processing task in Turkish. The stimuli consisted of 24 sentence-and-question pairs. Raw SNIRF files were copied unchanged into BIDS-NIRS, with only metadata tags rewritten for privacy.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
   "authors": {
     "Mutlu, Murat Can": {
       "orcid": "0000-0003-2933-6985"
@@ -12,6 +17,31 @@
       "orcid": "0000-0002-6016-4651"
     }
   },
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "near-infrared spectroscopy"
+    },
+    {
+      "term": "relative clause processing"
+    },
+    {
+      "term": "Turkish"
+    },
+    {
+      "term": "Prefrontal Cortex",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D017397"
+    },
+    {
+      "term": "sentence comprehension"
+    },
+    {
+      "term": "psycholinguistics"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.6084/m9.figshare.21923175.v1",
@@ -34,47 +64,26 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "fNIRS Recording of Prefrontal Cortex during Turkish Relative Clause Processing",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "fNIRS Dataset",
   "modalities": [
     "nirs"
   ],
-  "resource_type_specific": "fNIRS Dataset",
   "sizes": [
-    "22.62 MB (14 files)"
+    "33.64 MB (21 files)"
   ],
   "formats": [
     ".json",
+    ".md",
+    ".pdf",
+    ".png",
+    ".py",
+    ".rar",
+    ".sh",
     ".snirf",
-    ".tsv"
+    ".tsv",
+    ".txt",
+    ".xlsx"
   ],
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings of prefrontal cortex hemodynamic activity from healthy participants performing a Turkish relative clause processing task. Data were acquired with a 22-channel continuous-wave system at 7.8125 Hz (760 and 850 nm) while participants read 24 sentence-and-question pairs contrasting subject and object relative clauses. This copy is a BIDS-NIRS (SNIRF) conversion of 13 recordings from the public figshare release.",
-  "methods_description": "22-channel continuous-wave fNIRS recorded over the prefrontal cortex at 7.8125 Hz with wavelengths of 760 and 850 nm. Participants performed a relative clause processing task with 24 sentence-and-question pairs. Raw intensity data were stored in SNIRF format and converted to BIDS-NIRS without filtering or resampling.",
-  "keywords": [
-    {
-      "term": "fNIRS"
-    },
-    {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
-    },
-    {
-      "term": "Prefrontal Cortex",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D017397"
-    },
-    {
-      "term": "relative clause processing"
-    },
-    {
-      "term": "Turkish"
-    },
-    {
-      "term": "sentence comprehension"
-    }
-  ],
-  "source_hash": "2ee54bc57e9f4cbbd368cf5c68b3031af8657074db8c8bc17bff7f54e83c67fe"
+  "source_hash": "da7981396ccdef3d89b697e2c5247c7b50ba5854a1159b03d9e9f5eb5ca57108"
 }
