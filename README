@@ -58,3 +58,18 @@ The hemodynamic activity of fourteen subjects was collected via a 22-channel fNI
 - code/processing/: one-command fNIRS processing (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`), see code/processing/README.
 - code/qc/: unit check OK; channel layout CONSISTENT, 2 outlier recordings.
 - Paper (not included as PDF: licence/availability): https://doi.org/10.1111/ejn.15930
+
+## Paper and verification
+
+- Repository record: Mutlu, Murat Can (first author) (2023). fNIRS Recording of Prefrontal Cortex during Turkish Relative Clause Processing. https://doi.org/10.6084/m9.figshare.21923175.v1
+- Association with this dataset: no-paper (data statement: figshare record 'fNIRS Recording of Prefrontal Cortex during Turkish Relative Clause Processing' with README (the EJN article was not fetched) / [...]; N: 14 recorded; one damaged file excluded / deposit 13 sub-* folders; authors: Mutlu MC, Canbeyli R, Saybaşılı H / deposit same three authors).
+- Checked against this deposit at commit 37fbf63deb50 (facts-lane match in code/paper_match/match.json; every fact with deposit value, paper value, verdict, quote and source/page in code/paper_match/MATCH.md).
+- Copy in this deposit: sourcedata/paper/10.6084_m9.figshare.21923175.v1.txt (CC-BY; see sourcedata/paper/LICENSE.txt).
+- Agrees (2): device.sampling_rate_hz (7.8125); placement.n_channels (22).
+- Filled in from the repository record (0): no BIDS metadata field.
+- Stated by the repository record, not in the BIDS metadata of this deposit (documented in MATCH.md, not written into data or participant files) (1): placement.regions (prefrontal cortex).
+- Disagrees (1): participants.n: deposit 13, repository record 14. The data were kept; see Known issues.
+
+## Known issues
+
+- Paper/report check, participants.n: the repository record states 14 (doi:10.6084/m9.figshare.21923175.v1, record > description (Abstract), paragraph 4); the deposited data show 13 (match note: 14 recorded; one damaged recording was excluded from the dataset; the release holds 13). The data were kept as released (raw data are the reference).
