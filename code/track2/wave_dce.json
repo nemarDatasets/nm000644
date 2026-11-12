@@ -1,0 +1,65 @@
+{
+ "base": "733980298b4d6582221ce6a1e8b7198e1115e999",
+ "code_version": "a17591289f1dda71b4838fa56f2f093f1352b59f manifest_sha256=ca481ff5ff41d5d956df9545dfc9539f90f2e34dd72dd1d8e2d4577ffb4e4984",
+ "inputs": {
+  "C": {
+   "base": "733980298b4d6582221ce6a1e8b7198e1115e999",
+   "json_sha256": "4c8d1c961ce1745ec119b2717b362fb39d84fde8988f764ca8bd300ae32fa03d",
+   "path": "/voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/audit317/wave_c_1111/levels/nm000644.json",
+   "ready_sha256": "25b7ba1f7e50fcba482dbf092e129adaf7f3229420691f7d6b03ed3ac50ade59"
+  }
+ },
+ "payloads_added": [
+  "C"
+ ],
+ "payloads_skipped": {
+  "D": "montage QA fail: montage QA failed this tree: deposit in deposits_fail (entry code geomd0_v4, utc 2026-11-11T20:15:45Z, status final under the revised rule: every READY tree of this code )"
+ },
+ "results": {
+  "C": {
+   "codes_added": 15,
+   "column": "trial_type",
+   "evidence": [
+    {
+     "code": "*",
+     "finding": "event_codes status paper_not_accessible; mapped 0; papers: 10.1111/ejn.15930 (not_accessible); 10.3389/fnhum.2020.00252 (oa_html); 10.48550/arxiv.2610.40277 (oa_pdf)",
+     "quote": "",
+     "source": "audit317/paper_montage_1111/evidence/nm000644.json (paper round, miner D)"
+    }
+   ],
+   "existing_differs": 0,
+   "files_changed": [
+    "task-unknown_events.json"
+   ],
+   "n_levels": 15,
+   "payload_base": "733980298b4d6582221ce6a1e8b7198e1115e999",
+   "per_file": [
+    {
+     "codes_added": 15,
+     "file": "task-unknown_events.json",
+     "how": "Levels added"
+    }
+   ],
+   "status": "added",
+   "unmapped": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11",
+    "12",
+    "13",
+    "14",
+    "15"
+   ]
+  }
+ },
+ "rule": "additions only: new text files under derivatives/fnirs-montage/; Levels added to existing events.json files where the column had no Levels or a code was missing; participants.tsv columns added or n/a cells filled, descriptions added to participants.json; no existing key, value or cell changed; every payload checked for base drift against the live main this commit is built on",
+ "written_by": "fnirs_bids.track2_dce build-dce (private NEMAR enrichment, Track 2 wave DCE)"
+}
