@@ -1,3 +1,7 @@
+1.0.6
+  - Name changed to "fNIRS prefrontal responses to Turkish subject and object relative clauses in healthy participants (Mutlu et al. 2023)" (was "Prefrontal fNIRS during Turkish relative clause processing (Mutlu et al. 2023)"); README title updated to match
+  - GeneratedBy CodeURL now points to the conversion code kept in this deposit (code/); the previous URL did not resolve
+
 1.0.5
   - In 4 documents under sourcedata/, document-author properties that named persons who are not listed authors were replaced by the neutral placeholder "anonymized"; all other content is unchanged.
 
