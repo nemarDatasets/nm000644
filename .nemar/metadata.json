@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "Prefrontal fNIRS during Turkish relative clause processing (Mutlu et al. 2023)",
-  "description": "Prefrontal functional near-infrared spectroscopy (fNIRS) recordings from healthy participants performing a Turkish relative clause processing task. A 22-channel continuous-wave system sampled at 7.8125 Hz at 760 and 850 nm while participants read sentence-and-question pairs, with subject and object relative clauses as conditions. This BIDS-NIRS (SNIRF) copy contains 13 subjects and was converted from the public figshare release.",
-  "methods_description": "Hemodynamic activity was recorded with a 22-channel continuous-wave fNIRS system at 7.8125 Hz (wavelengths 760 and 850 nm) while participants performed a relative clause processing task in Turkish. The stimuli consisted of 24 sentence-and-question pairs. Raw SNIRF files were copied unchanged into BIDS-NIRS, with only metadata tags rewritten for privacy.",
+  "title": "fNIRS prefrontal responses to Turkish subject and object relative clauses in healthy participants (Mutlu et al. 2023)",
+  "description": "Functional near-infrared spectroscopy (fNIRS) recordings of prefrontal cortex activity from healthy participants performing a Turkish relative clause processing task. Stimuli were sentence-and-question pairs containing subject or object relative clauses, recorded with a 22-channel continuous-wave system at 7.8125 Hz (760 and 850 nm). This copy contains 13 participants converted to BIDS-NIRS in SNIRF format.",
+  "methods_description": "Hemodynamic activity was recorded with a 22-channel continuous-wave fNIRS system at a sampling rate of 7.8125 Hz (wavelengths 760 and 850 nm) while participants performed a relative clause processing task with 24 sentence-and-question pairs, half containing subject relative clauses and half object relative clauses.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -22,13 +22,9 @@
       "term": "fNIRS"
     },
     {
-      "term": "near-infrared spectroscopy"
-    },
-    {
-      "term": "relative clause processing"
-    },
-    {
-      "term": "Turkish"
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     },
     {
       "term": "Prefrontal Cortex",
@@ -36,10 +32,18 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D017397"
     },
     {
-      "term": "sentence comprehension"
+      "term": "relative clauses"
     },
     {
-      "term": "psycholinguistics"
+      "term": "Turkish"
+    },
+    {
+      "term": "sentence processing"
+    },
+    {
+      "term": "Psycholinguistics",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D011578"
     }
   ],
   "related_identifiers": [
@@ -70,7 +74,7 @@
     "nirs"
   ],
   "sizes": [
-    "33.64 MB (21 files)"
+    "33.67 MB (25 files)"
   ],
   "formats": [
     ".json",
@@ -85,5 +89,5 @@
     ".txt",
     ".xlsx"
   ],
-  "source_hash": "da7981396ccdef3d89b697e2c5247c7b50ba5854a1159b03d9e9f5eb5ca57108"
+  "source_hash": "beb6de960d1f5bbfeda0bd3856e0cc4733965002ea31f10d111f2d8e1a19fa7d"
 }
