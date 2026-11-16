@@ -1,3 +1,6 @@
+1.0.7
+  - Documented the time unit of recordings whose SNIRF files declare it as 'unknown' (read as seconds) in Known issues; signal data were not changed
+
 1.0.6
   - Name changed to "fNIRS prefrontal responses to Turkish subject and object relative clauses in healthy participants (Mutlu et al. 2023)" (was "Prefrontal fNIRS during Turkish relative clause processing (Mutlu et al. 2023)"); README title updated to match
   - GeneratedBy CodeURL now points to the conversion code kept in this deposit (code/); the previous URL did not resolve

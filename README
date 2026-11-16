@@ -73,3 +73,4 @@ The hemodynamic activity of fourteen subjects was collected via a 22-channel fNI
 ## Known issues
 
 - Paper/report check, participants.n: the repository record states 14 (doi:10.6084/m9.figshare.21923175.v1, record > description (Abstract), paragraph 4); the deposited data show 13 (match note: 14 recorded; one damaged recording was excluded from the dataset; the release holds 13). The data were kept as released (raw data are the reference).
+- Time unit: the SNIRF files of all 13 recordings declare the time unit 'unknown'. Read as seconds, their time axes give a sampling rate of 7.8125 Hz; no evidence supports milliseconds, and the time axes can be read as seconds. Signal data were not changed.
