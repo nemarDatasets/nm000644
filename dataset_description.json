@@ -29,5 +29,6 @@
   "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.1111/ejn.15930).",
   "EthicsApprovals": [
     "Human Research Ethical Committee of Boğaziçi University"
-  ]
+  ],
+  "Version": "1.0.10"
 }
