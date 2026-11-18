@@ -26,5 +26,8 @@
       "URL": "https://doi.org/10.6084/m9.figshare.21923175.v1"
     }
   ],
-  "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.1111/ejn.15930)."
+  "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.1111/ejn.15930).",
+  "EthicsApprovals": [
+    "Human Research Ethical Committee of Boğaziçi University"
+  ]
 }
