@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS prefrontal responses to Turkish subject and object relative clauses in healthy participants (Mutlu et al. 2023)",
-  "description": "Functional near-infrared spectroscopy (fNIRS) recordings of prefrontal cortex hemodynamic activity from healthy participants performing a Turkish relative clause processing task. Data were acquired with a 22-channel continuous-wave system at 7.8125 Hz while participants read sentence-and-question pairs containing subject or object relative clauses. This copy provides 13 recordings converted to BIDS-NIRS (SNIRF format).",
-  "methods_description": "Hemodynamic activity was recorded with a 22-channel continuous-wave fNIRS system (760 and 850 nm wavelengths) at a sampling rate of 7.8125 Hz. Participants performed a relative clause processing task with 24 sentence-and-question pairs, half containing subject relative clauses and half object relative clauses.",
+  "description": "Functional near-infrared spectroscopy (fNIRS) recordings of prefrontal cortex hemodynamic activity from 13 healthy participants performing a Turkish relative clause processing task. Data were acquired with a 22-channel continuous-wave system at 7.8125 Hz while participants processed subject and object relative clause sentences with comprehension questions. The dataset is a BIDS-NIRS (SNIRF) conversion of the public figshare release.",
+  "methods_description": "22-channel continuous-wave fNIRS (760 and 850 nm) sampled at 7.8125 Hz over prefrontal cortex during a sentence-and-question task with 24 stimulus pairs, half containing subject relative clauses and half object relative clauses. Raw CW intensity was stored in SNIRF format.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -22,12 +22,7 @@
       "term": "fNIRS"
     },
     {
-      "term": "functional near-infrared spectroscopy"
-    },
-    {
-      "term": "Prefrontal Cortex",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D017397"
+      "term": "prefrontal cortex"
     },
     {
       "term": "relative clauses"
@@ -85,5 +80,5 @@
     ".txt",
     ".xlsx"
   ],
-  "source_hash": "001b78b373212a9e5155eead9b46ee781d8fd91e14f6526c64c3d308cb5e7a78"
+  "source_hash": "bd54786412fcb05d206a9e3ea31a1c66f2ef1b23e3b23f8c59bc4230b2719b22"
 }
