@@ -1,10 +1,15 @@
-# fNIRS prefrontal responses to Turkish subject and object relative clauses in healthy participants (Mutlu et al. 2023)
+# fNIRS Recording of Prefrontal Cortex during Turkish Relative Clause Processing
 
 NEMAR BIDS release of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). Please cite the original release.
 
 ## Original description (repository metadata, shortened)
 
 The hemodynamic activity of fourteen subjects was collected via a 22-channel fNIRS system with a sampling rate of 7.8125 Hz while the subjects were performing a relative clause processing task in Turkish. The total stimuli consisted of 24 sentence-and-question pairs. Half of the sentences contained [...]
+
+
+## Citation and contact
+
+Mutlu, Murat Can, Canbeyli, Reşit, Saybaşılı, Hale. "fNIRS Recording of Prefrontal Cortex during Turkish Relative Clause Processing". https://doi.org/10.6084/m9.figshare.21923175.v1. This deposit is a signal-identical BIDS conversion of that release.
 
 ## Source
 
@@ -15,6 +20,17 @@ The hemodynamic activity of fourteen subjects was collected via a 22-channel fNI
 - Publication year: 2023
 - Licence stated by the source: CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/legalcode)
 - Associated paper: doi:10.1111/ejn.15930 (Functional near‐infrared spectroscopy shows that object relative clauses are more difficult to process than subject relative clauses in Turkish) [paper link (confirmed, repo;title)]
+
+
+## Licence and ethics status (2026-12-01)
+
+- Licence recorded for this deposit: CC-BY-4.0. Where the source record states no licence, reuse only under the source record's terms until the authors confirm a licence (not yet confirmed for this deposit).
+- Ethics approvals recorded in dataset_description.json: Human Research Ethical Committee of Boğaziçi University.
+
+
+## At a glance
+
+- 13 participant(s); 13 SNIRF recording(s); task(s): unknown; sampling 7.8125 Hz (conversion is signal-identical; details in Conversion below).
 
 ## Contents of this copy
 
