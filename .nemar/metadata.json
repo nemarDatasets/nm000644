@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS Recording of Prefrontal Cortex during Turkish Relative Clause Processing",
-  "description": "Continuous-wave fNIRS recordings of prefrontal cortex hemodynamic activity from healthy participants performing a Turkish relative clause processing task. A 22-channel system sampled at 7.8125 Hz while participants read sentence-and-question pairs containing subject or object relative clauses. This BIDS-NIRS (SNIRF) conversion contains 13 participants and is intended for studying the neural processing demands of syntactic complexity.",
-  "methods_description": "Hemodynamic activity was recorded with a 22-channel continuous-wave fNIRS system (760 and 850 nm wavelengths, 7.8125 Hz sampling rate) over the prefrontal cortex while participants performed a relative clause processing task with 24 sentence-and-question pairs, half containing subject and half object relative clauses.",
+  "description": "Functional near-infrared spectroscopy (fNIRS) recordings of prefrontal cortex hemodynamic activity from 13 healthy participants performing a Turkish relative clause processing task. Data were collected with a 22-channel continuous-wave system at 7.8125 Hz using 760 and 850 nm wavelengths, with sentence-and-question stimulus pairs. This is a BIDS-NIRS (SNIRF) conversion of the public figshare release.",
+  "methods_description": "Hemodynamic activity was recorded with a 22-channel continuous-wave fNIRS system (760 and 850 nm, 7.8125 Hz) over prefrontal cortex while participants processed 24 sentence-and-question pairs containing relative clauses. Raw CW intensity data were stored in SNIRF format and converted to BIDS without filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -32,18 +32,13 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D017397"
     },
     {
-      "term": "relative clauses"
+      "term": "relative clause processing"
     },
     {
       "term": "Turkish"
     },
     {
-      "term": "sentence processing"
-    },
-    {
-      "term": "Psycholinguistics",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D011578"
+      "term": "sentence comprehension"
     }
   ],
   "related_identifiers": [
@@ -80,7 +75,6 @@
     ".json",
     ".md",
     ".pdf",
-    ".png",
     ".py",
     ".rar",
     ".sh",
@@ -90,5 +84,5 @@
     ".xlsx",
     ".yml"
   ],
-  "source_hash": "39b5169b9a4c0837d49f97915dfeea9663ad4ef7672acb21fe120627c2aaacec"
+  "source_hash": "dde0ab1db176a5f9eeb414053cee306e8cf3ccab73300f2050ce2b4919929610"
 }
