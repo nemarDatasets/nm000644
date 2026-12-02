@@ -22,9 +22,9 @@ Mutlu, Murat Can, Canbeyli, Reşit, Saybaşılı, Hale. "fNIRS Recording of Pref
 - Associated paper: doi:10.1111/ejn.15930 (Functional near‐infrared spectroscopy shows that object relative clauses are more difficult to process than subject relative clauses in Turkish) [paper link (confirmed, repo;title)]
 
 
-## Licence and ethics status (2026-12-01)
+## Licence and ethics status (2026-12-02)
 
-- Licence recorded for this deposit: CC-BY-4.0. Where the source record states no licence, reuse only under the source record's terms until the authors confirm a licence (not yet confirmed for this deposit).
+- Licence recorded for this deposit: CC-BY-4.0 (matching the open licence stated by the source record).
 - Ethics approvals recorded in dataset_description.json: Human Research Ethical Committee of Boğaziçi University.
 
 
@@ -68,7 +68,7 @@ Mutlu, Murat Can, Canbeyli, Reşit, Saybaşılı, Hale. "fNIRS Recording of Pref
 
 ## Source data, code and quality checks (version 1.0.1)
 
-- sourcedata/figshare_21923175/: the original release files exactly as downloaded (see sourcedata/README for origin, retrieval date, checksums, licence and the files left out by the privacy screen).
+- sourcedata/figshare_21923175/: the original release files original data archive (auxiliary document/image files removed) (see sourcedata/README for origin, retrieval date, checksums, licence and the files left out by the privacy screen).
 - code/: the conversion code and inputs used for this copy, run.sh to reproduce it from sourcedata/, review and gate reports.
 - code/processing/: one-command fNIRS processing (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`), see code/processing/README.
 - code/qc/: unit check OK; channel layout CONSISTENT, 2 outlier recordings.
