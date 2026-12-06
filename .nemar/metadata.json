@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS Recording of Prefrontal Cortex during Turkish Relative Clause Processing",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings of prefrontal cortex activity from healthy participants performing a Turkish relative clause processing task. A 22-channel continuous-wave system sampled at 7.8125 Hz while participants read sentence-and-question pairs, with subject and object relative clauses contrasted. This is a BIDS-NIRS (SNIRF) conversion of a public figshare release, covering 13 participants.",
-  "methods_description": "Hemodynamic activity was recorded with a 22-channel continuous-wave fNIRS system (760 and 850 nm wavelengths, 7.8125 Hz sampling) over the prefrontal cortex while participants processed 24 sentence-and-question pairs. Raw SNIRF files were converted to BIDS without filtering, resampling or rescaling.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings of prefrontal cortex hemodynamic activity from 13 healthy participants performing a Turkish relative clause processing task. Data were acquired with a 22-channel continuous-wave system at 7.8125 Hz using wavelengths of 760 and 850 nm. The task used sentence-and-question pairs to compare subject and object relative clauses. The release is a BIDS-NIRS (SNIRF) conversion of a public figshare deposit.",
+  "methods_description": "Hemodynamic activity was recorded with a 22-channel continuous-wave fNIRS system (760 and 850 nm, 7.8125 Hz) over the prefrontal cortex while participants processed 24 sentence-and-question pairs in Turkish. Raw intensity data were converted to BIDS-NIRS SNIRF without filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -75,12 +75,11 @@
     ".json",
     ".md",
     ".py",
-    ".rar",
     ".sh",
     ".snirf",
     ".tsv",
     ".txt",
     ".yml"
   ],
-  "source_hash": "44087d2d4e89c0770eca65956af9bc64998164529fbc7811ceefa677f16e5860"
+  "source_hash": "10110dc2b0fcf947c0909e763bb20dad558caaac869c3aa1896b6c3c66dfd139"
 }
