@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS Recording of Prefrontal Cortex during Turkish Relative Clause Processing",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings of prefrontal cortex hemodynamic activity from 13 healthy participants performing a Turkish relative clause processing task. Data were acquired with a 22-channel continuous-wave system at 7.8125 Hz using wavelengths of 760 and 850 nm. The task used sentence-and-question pairs to compare subject and object relative clauses. The release is a BIDS-NIRS (SNIRF) conversion of a public figshare deposit.",
-  "methods_description": "Hemodynamic activity was recorded with a 22-channel continuous-wave fNIRS system (760 and 850 nm, 7.8125 Hz) over the prefrontal cortex while participants processed 24 sentence-and-question pairs in Turkish. Raw intensity data were converted to BIDS-NIRS SNIRF without filtering or resampling.",
+  "description": "Continuous-wave fNIRS recordings of the prefrontal cortex from 13 healthy participants performing a Turkish sentence comprehension task. The task contrasted subject relative clauses with object relative clauses (12 trials each). Recordings were made with a 22-channel NIRx NIRSport system and converted to BIDS-NIRS in SNIRF format.",
+  "methods_description": "Data were acquired with a NIRx NIRSport continuous-wave system at 7.8125 Hz, using 8 sources and 7 detectors (22 source-detector pairs) at 760 and 850 nm over the prefrontal cortex. Participants completed a 24-trial Turkish relative clause comprehension task (12 subject and 12 object relative clauses).",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -72,6 +72,7 @@
     "33.67 MB (25 files)"
   ],
   "formats": [
+    ".html",
     ".json",
     ".md",
     ".py",
@@ -81,5 +82,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "10110dc2b0fcf947c0909e763bb20dad558caaac869c3aa1896b6c3c66dfd139"
+  "source_hash": "02a47c0dd9cd1f42ed95c61f7a5c37b4a8f3a4ed11324238ba7ef8b7d5e7cade"
 }
