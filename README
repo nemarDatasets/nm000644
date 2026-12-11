@@ -1,95 +1,18 @@
 # fNIRS Recording of Prefrontal Cortex during Turkish Relative Clause Processing
 
-NEMAR BIDS release of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). Please cite the original release.
+## Overview
 
-## Original description (repository metadata, shortened)
+BIDS-NIRS (`BIDS 1.10.0`, `DatasetType: raw`, SNIRF 1.1) conversion of `13` continuous-wave fNIRS recording(s) across `13` participant(s) (`1.5302` hours) from `10.6084/m9.figshare.21923175.v1` (Version `1`, `CC-BY-4.0`), accompanying `10.1111/ejn.15930`.
 
-The hemodynamic activity of fourteen subjects was collected via a 22-channel fNIRS system with a sampling rate of 7.8125 Hz while the subjects were performing a relative clause processing task in Turkish. The total stimuli consisted of 24 sentence-and-question pairs. Half of the sentences contained [...]
+- **Cohort and recordings (`13` participant(s), `13` SNIRF recording(s), `1.5302` hours):** Converts all `13` participant continuous-wave prefrontal fNIRS recordings (`13` of `13` files in Figshare `10.6084/m9.figshare.21923175.v1`; Mutlu et al., 2023, Sections 2.1 and 3 report `14` healthy volunteers recruited and `1` excluded upstream due to a damaged fNIRS data file). Acquired on a `22`-channel NIRx NIRSport system at `7.8125 Hz` across `8` sources and `7` detectors (`22` source-detector pairs measured at `760.0` nm and `850.0` nm = `44` `NIRSCWAMPLITUDE` channels per SNIRF file, `units: n/a`). The BIDS task entity `task-unknown` (preserved for S3 annex path stability) corresponds to the `24`-trial Turkish subject- and object-relative-clause (`12` SRC + `12` ORC) sentence comprehension task. SNIRF `MeasurementDate` tags are coarsened to `January 1` of the recording year (`YYYY-01-01`). Includes a 4-file regular-Git `derivatives/neuralreport/` quality-control summary. NeuralReport QC (`derivatives/neuralreport/`): `qc_passed=True` (`13/13` SNIRF recordings loaded).
+- **Omitted upstream files:** The upstream `.rar` container archive, behavioural/analysis scripts, and internal `sourcedata/` crosswalk tables are omitted from this BIDS repository and remain available at `https://doi.org/10.6084/m9.figshare.21923175.v1`.
 
+## Upstream data citation and published study
 
-## Citation and contact
+- **Upstream dataset (`SourceDatasets`):** Mutlu, Murat Can; Canbeyli, Reşit; Saybaşılı, Hale (2023). "fNIRS Recording of Prefrontal Cortex during Turkish Relative Clause Processing". Figshare, Version 1, https://doi.org/10.6084/m9.figshare.21923175.v1 (`CC-BY-4.0`).
+- **Published study (`ReferencesAndLinks`):** Mutlu, M. C., Canbeyli, R., & Saybaşılı, H. (2023). *Functional near-infrared spectroscopy shows that object relative clauses are more demanding than subject relative clauses in Turkish*. *European Journal of Neuroscience*, 57(6), 982–994, https://doi.org/10.1111/ejn.15930.
 
-Mutlu, Murat Can, Canbeyli, Reşit, Saybaşılı, Hale. "fNIRS Recording of Prefrontal Cortex during Turkish Relative Clause Processing". https://doi.org/10.6084/m9.figshare.21923175.v1. This deposit is a signal-identical BIDS conversion of that release.
+## Licence and ethics status
 
-## Source
-
-- Repository: figshare (figshare:21923175)
-- Dataset DOI: https://doi.org/10.6084/m9.figshare.21923175.v1
-- URL: https://doi.org/10.6084/m9.figshare.21923175.v1
-- Creators (repository metadata): Mutlu, Murat Can; Canbeyli, Reşit; Saybaşılı, Hale
-- Publication year: 2023
-- Licence stated by the source: CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/legalcode)
-- Associated paper: doi:10.1111/ejn.15930 (Functional near‐infrared spectroscopy shows that object relative clauses are more difficult to process than subject relative clauses in Turkish) [paper link (confirmed, repo;title)]
-
-
-## Licence and ethics status (2026-12-02)
-
-- Licence recorded for this deposit: CC-BY-4.0 (matching the open licence stated by the source record).
-- Ethics approvals recorded in dataset_description.json: Human Research Ethical Committee of Boğaziçi University.
-
-
-## At a glance
-
-- 13 participant(s); 13 SNIRF recording(s); task(s): unknown; sampling 7.8125 Hz (conversion is signal-identical; details in Conversion below).
-
-## Contents of this copy
-
-- Recordings converted: 13 of 13 selected (snirf files in the release); subjects: 13; total duration: 1.53 h.
-- fNIRS recording files found by the census, by format: {'snirf': 12, 'added_from_listing': 1}. Only the snirf files were converted.
-- 1 snirf files missing from the census inventory (same name and size as another file but different content) were found in the archive listing and converted.
-- Other files in the release, not converted (file type: count, from the census inventory): {'ds_store': 14, 'xlsx': 4, 'pdf': 1}. They stay available from the source repository.
-- Tasks (BIDS task labels): unknown.
-- Wavelengths (census, nm): 760; 850.
-- Signal type (census): raw CW intensity (SNIRF dataType 1).
-- BIDS channel types in the converted files (channel count over all runs): {'NIRSCWAMPLITUDE': 572}. channels.tsv units are n/a unless the SNIRF file states a dataUnit.
-
-## Participants
-
-- participants.tsv lists the 13 converted subjects. The release has no per-subject demographic table, so only participant_id is given.
-- Census value, population: Healthy (source: paper (gold)).
-
-## Conversion
-
-- SNIRF files were copied object by object (signals, time, probe, stimuli and auxiliary groups unchanged). Only /nirs/metaDataTags was rewritten: SubjectID set to the BIDS label, MeasurementDate reduced to year-month-01 (or set to unknown when the tag held no date), and tags outside a technical allow-list (units, manufacturer, model, software version, measurement time of day) dropped.
-- Subject labels: plain source codes are kept; other source codes (names, initials, dates in folder names) are replaced by p###. The mapping from source codes to BIDS labels is included as sourcedata/subject_map.tsv (columns source_code and bids_label; the source codes are the folder or file codes of the public release).
-- No signal was filtered, resampled, cropped or rescaled. The conversion was checked by re-reading every output SNIRF and comparing samples, time vector and channel list with the source file (all equal), and by counting events independently in the source.
-- 13 of 13 converted files open with mne.io.read_raw_snirf (MNE-Python).
-
-## Optode positions
-
-- Positions stored in the source files were kept as they are (dimensions seen: [3]). The coordinate frame is not stated in the files, so coordsystem.json says Other.
-- Census position class: (b) 3D positions, subject/unstated frame.
-
-## Events
-
-- 338 events over all runs, one events.tsv per run with events; trial_type is the stimulus name in the source file.
-- 338 stimulus rows repeat another row exactly (the source files carry duplicate stim groups, as Homer3 exports do); each event is listed once in events.tsv. The SNIRF files keep the source stim groups.
-- Condition labels found by the census: 1; 10; 11; 12; 13; 14; 15; 2; 3; 4; 5; 6.
-
-## Source data, code and quality checks (version 1.0.1)
-
-- sourcedata/figshare_21923175/: the original release files original data archive (auxiliary document/image files removed) (see sourcedata/README for origin, retrieval date, checksums, licence and the files left out by the privacy screen).
-- code/: the conversion code and inputs used for this copy, run.sh to reproduce it from sourcedata/, review and gate reports.
-- code/processing/: one-command fNIRS processing (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`), see code/processing/README.
-- code/qc/: unit check OK; channel layout CONSISTENT, 2 outlier recordings.
-- Paper (not included as PDF: licence/availability): https://doi.org/10.1111/ejn.15930
-
-## Paper and verification
-
-- Repository record: Mutlu, Murat Can (first author) (2023). fNIRS Recording of Prefrontal Cortex during Turkish Relative Clause Processing. https://doi.org/10.6084/m9.figshare.21923175.v1
-- Association with this dataset: own paper doi:10.1111/ejn.15930. Basis, checked on 18 November 2026 against the paper's full text: the deposit cites it in ReferencesAndLinks and HowToAcknowledge, and it reports 14 recorded participants and analyses 13 after one damaged file, the 13 participants of this deposit. Earlier check of the repository record alone: no-paper (data statement: figshare record 'fNIRS Recording of Prefrontal Cortex during Turkish Relative Clause Processing' with README (the EJN article was not fetched) / [...]; N: 14 recorded; one damaged file excluded / deposit 13 sub-* folders; authors: Mutlu MC, Canbeyli R, Saybaşılı H / deposit same three authors).
-- Checked against this deposit at commit 37fbf63deb50 (match in code/paper_match/match.json; every fact with deposit value, paper value, verdict, quote and source/page in code/paper_match/MATCH.md).
-- Copy in this deposit: sourcedata/paper/10.6084_m9.figshare.21923175.v1.txt (CC-BY; see sourcedata/paper/LICENSE.txt).
-- Agrees (2): device.sampling_rate_hz (7.8125); placement.n_channels (22).
-- Filled in from the repository record (0): no BIDS metadata field.
-- Stated by the repository record, not in the BIDS metadata of this deposit (documented in MATCH.md, not written into data or participant files) (1): placement.regions (prefrontal cortex).
-- Disagrees (1): participants.n: deposit 13, repository record 14. The data were kept; see Known issues.
-
-## Known issues
-
-- Paper/report check, participants.n: the repository record states 14 (doi:10.6084/m9.figshare.21923175.v1, record > description (Abstract), paragraph 4); the deposited data show 13 (match note: 14 recorded; one damaged recording was excluded from the dataset; the release holds 13). The data were kept as released (raw data are the reference).
-- Time unit: the SNIRF files of all 13 recordings declare the time unit 'unknown'. Read as seconds, their time axes give a sampling rate of 7.8125 Hz; no evidence supports milliseconds, and the time axes can be read as seconds. Signal data were not changed.
-
-## Source files not included in this release
-
-The original upstream files that the BIDS conversion was made from (1 x .rar) are not part of this release; only the converted BIDS data are. The exact upstream source is cited in SourceDatasets and in the Source section above.
+- **Licence recorded for this deposit:** `CC-BY-4.0` (matching the upstream release `10.6084/m9.figshare.21923175.v1` Version `1` and covering the converted BIDS-NIRS files and `derivatives/neuralreport/`; see `LICENSE`).
+- **Ethics approvals recorded in `dataset_description.json`:** `"The Human Research Ethical Committee of Bogaziçi University approved the study."` (see `10.1111/ejn.15930`).

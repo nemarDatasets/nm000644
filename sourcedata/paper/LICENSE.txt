@@ -1,6 +1,0 @@
-Repository record: fNIRS Recording of Prefrontal Cortex during Turkish Relative Clause Processing
-DOI: https://doi.org/10.6084/m9.figshare.21923175.v1
-Journal / year: n/a 2023
-File: 10.6084_m9.figshare.21923175.v1.txt: plain text of the copy at https://api.datacite.org/dois/10.6084%2Fm9.figshare.21923175.v1 (n/a); spans flagged by the privacy screen replaced by "[screened]".
-Text licence: CC-BY (https://creativecommons.org/licenses/by/4.0/); redistribution allowed. Source of the licence statement: facts lane text/nm000644.meta.json (licence_of_this_copy), retrieved 2026-11-08T15:39:44Z.
-Please cite the repository record; the licence terms above apply to these files.

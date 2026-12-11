@@ -23,12 +23,13 @@
   "SourceDatasets": [
     {
       "DOI": "10.6084/m9.figshare.21923175.v1",
-      "URL": "https://doi.org/10.6084/m9.figshare.21923175.v1"
+      "URL": "https://doi.org/10.6084/m9.figshare.21923175.v1",
+      "Version": "1"
     }
   ],
-  "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.1111/ejn.15930).",
+  "HowToAcknowledge": "Please cite the original upstream dataset (\"fNIRS Recording of Prefrontal Cortex during Turkish Relative Clause Processing\", https://doi.org/10.6084/m9.figshare.21923175.v1, Version 1) and the associated publication (https://doi.org/10.1111/ejn.15930).",
   "EthicsApprovals": [
-    "Human Research Ethical Committee of Boğaziçi University"
+    "The Human Research Ethical Committee of Bogaziçi University approved the study."
   ],
-  "Version": "1.0.16"
+  "Version": "1.0.17"
 }

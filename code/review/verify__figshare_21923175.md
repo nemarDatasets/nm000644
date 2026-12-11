@@ -1,5 +1,0 @@
-VERIFY: RESOLVED
-P1-1 RESOLVED bids/ has 13 subjects (sub-01..05, 07..14, sub-09 present); participants.tsv 13 rows; conv/subject_map.tsv source 9 -> 09; gate_report.json subjects=13, hours=1.53, events expected=tsv=338, roundtrip 13/13 data_exact; sub-09 SNIRF md5 differs from sub-04 (a1866ba0… vs 9d57c6b7…) and its events.tsv differs, so it is real S9 content, not a copy of S4; STATE last line gated_ok (snapshot ef0f536838)
-P1-2 RESOLVED bids/README line 21 "Recordings converted: 13 of 13 selected"; line 22 census formats {'snirf': 12, 'added_from_listing': 1}; line 23 states explicitly that 1 snirf file missing from the census inventory (same name+size, different content) was found in the archive listing and converted
-
-Notes (P2/P3, not required): README line 52 still prints the truncated census label list (omits 7, 8, 9) (P2-1 open); line 51 still attributes duplicate stim groups to Homer3 (P3-1 open). conversion_report.json still carries subjects_census='12' (informational). No new P0 seen.
