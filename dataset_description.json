@@ -5,8 +5,8 @@
   "License": "CC-BY-4.0",
   "Authors": [
     "Mutlu, Murat Can",
-    "Canbeyli, Reşit",
-    "Saybaşılı, Hale"
+    "Canbeyli, Re\u015fit",
+    "Sayba\u015f\u0131l\u0131, Hale"
   ],
   "ReferencesAndLinks": [
     "https://doi.org/10.6084/m9.figshare.21923175.v1",
@@ -29,7 +29,7 @@
   ],
   "HowToAcknowledge": "Please cite the original upstream dataset (\"fNIRS Recording of Prefrontal Cortex during Turkish Relative Clause Processing\", https://doi.org/10.6084/m9.figshare.21923175.v1, Version 1) and the associated publication (https://doi.org/10.1111/ejn.15930).",
   "EthicsApprovals": [
-    "The Human Research Ethical Committee of Bogaziçi University approved the study."
+    "The Human Research Ethical Committee of Bogazi\u00e7i University approved the study."
   ],
-  "Version": "1.0.17"
+  "Version": "1.0.18"
 }
