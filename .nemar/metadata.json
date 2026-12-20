@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS Recording of Prefrontal Cortex during Turkish Relative Clause Processing",
-  "description": "Continuous-wave fNIRS recordings of the prefrontal cortex from 13 healthy participants performing a Turkish sentence comprehension task. The task contrasted subject relative clauses with object relative clauses (12 trials each). Recordings were made with a 22-channel NIRx NIRSport system and converted to BIDS-NIRS in SNIRF format.",
-  "methods_description": "Data were acquired with a NIRx NIRSport continuous-wave system at 7.8125 Hz, using 8 sources and 7 detectors (22 source-detector pairs) at 760 and 850 nm over the prefrontal cortex. Participants completed a 24-trial Turkish relative clause comprehension task (12 subject and 12 object relative clauses).",
+  "description": "Continuous-wave fNIRS recordings of the prefrontal cortex from 13 healthy participants performing a Turkish sentence comprehension task. The task contrasted 12 subject relative clause and 12 object relative clause sentences. Data were acquired with a 22-channel NIRx NIRSport system and converted to BIDS-NIRS (SNIRF), with a quality-control report included.",
+  "methods_description": "Prefrontal fNIRS was recorded with a NIRx NIRSport system at 7.8125 Hz using 8 sources and 7 detectors (22 source-detector pairs) at 760 and 850 nm. Participants completed a 24-trial Turkish relative clause comprehension task (12 subject and 12 object relative clauses).",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -22,23 +22,21 @@
       "term": "fNIRS"
     },
     {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+      "term": "prefrontal cortex"
     },
     {
-      "term": "Prefrontal Cortex",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D017397"
-    },
-    {
-      "term": "relative clause processing"
+      "term": "relative clauses"
     },
     {
       "term": "Turkish"
     },
     {
       "term": "sentence comprehension"
+    },
+    {
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     }
   ],
   "related_identifiers": [
@@ -82,5 +80,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "02a47c0dd9cd1f42ed95c61f7a5c37b4a8f3a4ed11324238ba7ef8b7d5e7cade"
+  "source_hash": "64f22c46968f826a89bc8ec74500094ffc280046311fa2f0ee3c970d7a2e9111"
 }
