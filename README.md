@@ -18,7 +18,7 @@ BIDS-NIRS (`BIDS 1.10.0`, `DatasetType: raw`, SNIRF 1.1) conversion of `13` cont
 - **Ethics approvals recorded in `dataset_description.json`:** `"The Human Research Ethical Committee of Bogaziçi University approved the study."` (see `10.1111/ejn.15930`).
 
 ## Directory layout
-- `dataset_description.json`, `README.md`, `CHANGES`, `LICENSE`, `participants.tsv`, `participants.json`: BIDS root metadata and official CC-BY-4.0 license text.
+- `dataset_description.json`, `README.md`, `CHANGES`, `LICENSE`, `participants.tsv`, `participants.json`, `task-unknown_events.json`: BIDS root metadata and official CC-BY-4.0 license text.
 - `sub-*/nirs/`: 13 subject directories (`sub-01` through `sub-14`, excluding `sub-06` whose upstream file was damaged) containing 13 continuous-wave SNIRF recordings (`*_task-unknown_nirs.snirf`, 44 channels at 7.8125 Hz (7.81 Hz)) with per-file `*_nirs.json`, `*_channels.tsv`, `*_events.tsv`, `*_optodes.tsv`, and `*_coordsystem.json`.
 - `code/`: BIDS-NIRS conversion and QC scripts.
 - `derivatives/neuralreport/`: 4-file automated signal-quality report (`report.html`, `summary.json`, `dataset_description.json`, `README.md`).
