@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS Recording of Prefrontal Cortex during Turkish Relative Clause Processing",
-  "description": "Continuous-wave fNIRS recordings of the prefrontal cortex from 13 healthy participants performing a Turkish sentence comprehension task. The task contrasted 12 subject relative clause and 12 object relative clause trials. Data were acquired with a 22-channel NIRx NIRSport system and converted to BIDS-NIRS (SNIRF) format from the original figshare release.",
-  "methods_description": "Prefrontal fNIRS was recorded with a NIRx NIRSport system at 7.8125 Hz using 8 sources and 7 detectors (22 source-detector pairs) at 760 and 850 nm. Participants completed a 24-trial Turkish relative clause comprehension task (12 subject-relative, 12 object-relative). One of 14 recruited participants was excluded upstream because of a damaged data file.",
+  "description": "Continuous-wave fNIRS recordings of the prefrontal cortex from 13 healthy participants performing a Turkish sentence comprehension task with subject and object relative clauses. Data were acquired with a 22-channel NIRx NIRSport system at two wavelengths (760 and 850 nm) and converted to BIDS-NIRS in SNIRF format. The dataset supports investigation of the processing difficulty of object versus subject relative clauses in Turkish.",
+  "methods_description": "Continuous-wave fNIRS was recorded with a NIRx NIRSport system at 7.8125 Hz using 8 sources and 7 detectors (22 source-detector pairs, wavelengths 760 and 850 nm) over the prefrontal cortex. Participants completed a 24-trial sentence comprehension task with 12 subject-relative and 12 object-relative clauses.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -25,7 +25,7 @@
       "term": "prefrontal cortex"
     },
     {
-      "term": "relative clause processing"
+      "term": "relative clauses"
     },
     {
       "term": "Turkish"
@@ -37,6 +37,9 @@
       "term": "Spectroscopy, Near-Infrared",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+    },
+    {
+      "term": "Psycholinguistics"
     }
   ],
   "related_identifiers": [
@@ -80,5 +83,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "95cbe7f3c9576a601e00545c81b9101b7bfa80b1b4b180c0a24c38a9768bc8d9"
+  "source_hash": "0c3e2ccafb3fcd86302fd4ee0ff769037f602bb56401131af22724a157db46c4"
 }
