@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS Recording of Prefrontal Cortex during Turkish Relative Clause Processing",
-  "description": "Continuous-wave fNIRS recordings of the prefrontal cortex from 13 healthy participants performing a Turkish sentence comprehension task. The task contrasted 12 subject-relative-clause and 12 object-relative-clause sentences. Data were acquired with a 22-channel NIRx NIRSport system and converted to BIDS-NIRS (SNIRF), with a derivative quality-control report.",
-  "methods_description": "Recordings were acquired with a NIRx NIRSport continuous-wave system at 7.8125 Hz, using 8 sources and 7 detectors (22 source-detector pairs) at 760 and 850 nm over the prefrontal cortex. Participants completed a 24-trial sentence comprehension task (12 subject-relative and 12 object-relative clauses).",
+  "description": "Continuous-wave fNIRS recordings of the prefrontal cortex from 13 healthy participants performing a Turkish sentence comprehension task. The task contrasted 12 subject relative clause and 12 object relative clause trials. Data were acquired with a 22-channel NIRx NIRSport system and converted to BIDS-NIRS (SNIRF) format from the original figshare release.",
+  "methods_description": "Prefrontal fNIRS was recorded with a NIRx NIRSport system at 7.8125 Hz using 8 sources and 7 detectors (22 source-detector pairs) at 760 and 850 nm. Participants completed a 24-trial Turkish relative clause comprehension task (12 subject-relative, 12 object-relative). One of 14 recruited participants was excluded upstream because of a damaged data file.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -22,11 +22,6 @@
       "term": "fNIRS"
     },
     {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
-    },
-    {
       "term": "prefrontal cortex"
     },
     {
@@ -37,6 +32,11 @@
     },
     {
       "term": "sentence comprehension"
+    },
+    {
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     }
   ],
   "related_identifiers": [
@@ -80,5 +80,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "fd7de36d01f5dbb52c16780c6bcd628edc95efe4d378d7b690f846beb15eef25"
+  "source_hash": "95cbe7f3c9576a601e00545c81b9101b7bfa80b1b4b180c0a24c38a9768bc8d9"
 }
