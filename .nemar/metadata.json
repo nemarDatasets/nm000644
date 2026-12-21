@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS Recording of Prefrontal Cortex during Turkish Relative Clause Processing",
-  "description": "Continuous-wave fNIRS recordings of the prefrontal cortex from 13 healthy participants performing a Turkish sentence comprehension task with subject and object relative clauses. Data were acquired with a 22-channel NIRx NIRSport system at two wavelengths (760 and 850 nm) and converted to BIDS-NIRS in SNIRF format. The dataset supports investigation of the processing difficulty of object versus subject relative clauses in Turkish.",
-  "methods_description": "Continuous-wave fNIRS was recorded with a NIRx NIRSport system at 7.8125 Hz using 8 sources and 7 detectors (22 source-detector pairs, wavelengths 760 and 850 nm) over the prefrontal cortex. Participants completed a 24-trial sentence comprehension task with 12 subject-relative and 12 object-relative clauses.",
+  "description": "Continuous-wave fNIRS recordings of the prefrontal cortex from 13 healthy participants performing a Turkish sentence comprehension task. The task contrasted 12 subject relative clause and 12 object relative clause trials. Data were acquired with a 22-channel NIRx NIRSport system and converted to BIDS-NIRS (SNIRF). They accompany a study showing that object relative clauses are more demanding to process than subject relative clauses in Turkish.",
+  "methods_description": "Prefrontal fNIRS was recorded with a NIRx NIRSport system at 7.8125 Hz using 8 sources and 7 detectors (22 source-detector pairs) at 760 and 850 nm. Participants read 24 Turkish sentences (12 subject and 12 object relative clauses). One of 14 recruited volunteers was excluded upstream because of a damaged data file.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -22,24 +22,24 @@
       "term": "fNIRS"
     },
     {
-      "term": "prefrontal cortex"
+      "term": "functional near-infrared spectroscopy"
     },
     {
       "term": "relative clauses"
     },
     {
+      "term": "sentence processing"
+    },
+    {
       "term": "Turkish"
     },
     {
-      "term": "sentence comprehension"
-    },
-    {
-      "term": "Spectroscopy, Near-Infrared",
+      "term": "Prefrontal Cortex",
       "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+      "value_uri": "http://id.nlm.nih.gov/mesh/D017397"
     },
     {
-      "term": "Psycholinguistics"
+      "term": "psycholinguistics"
     }
   ],
   "related_identifiers": [
@@ -83,5 +83,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "0c3e2ccafb3fcd86302fd4ee0ff769037f602bb56401131af22724a157db46c4"
+  "source_hash": "f6e0cc89f0b9c8e11284c75228a08b92a7a8bc0d49e059bfe7a2bbf0d58a286d"
 }
