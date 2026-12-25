@@ -1,3 +1,6 @@
+1.0.19	2026-12-25
+	- Replaced LICENSE with official CC-BY-4.0 text, removed dangling task-unknown_events.json reference from README.md, and aligned events.tsv value column with trial_type across 13 files.
+
 1.0.18	2026-12-20
 	- Renamed README to README.md and added Directory layout section matching repository contents.
 	- Verified official CC-BY-4.0 LICENSE file and tab-separated CHANGES formatting.
